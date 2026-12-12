@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b0909">
+  <title>Берсерк — Путь Чёрного мечника</title>
+  <meta name="description" content="Пройдите путь Гатса в десяти иллюстрированных главах по манге Кэнтаро Миуры. От первых костров наёмников до острова эльфов.">
+  <link rel="icon" href="assets/brand.svg">
+  <link rel="preload" as="image" href="assets/cover.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="chronicle.js"></script>
+</head>
+<body>
+  <header>
+    <a href="#prologue" class="logo" aria-label="Берсерк. К прологу"><img src="assets/brand.svg" width="27" height="46" alt=""><span>Berserk</span></a>
+    <div class="options">
+      <button type="button" class="audio micro" aria-label="Звук" aria-pressed="false" title="Включить звук"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>Звук</span></button>
+      <i class="divide"></i>
+      <button type="button" class="contents micro" aria-haspopup="dialog" aria-controls="index"><span>Главы</span><span class="burger"></span></button>
+    </div>
+  </header>
+  <main id="journey"></main>
+  <nav class="rail" aria-label="Навигация по главам"></nav>
+  <footer>
+    <button type="button" class="counter" aria-label="Все главы" aria-haspopup="dialog"><b>01</b><span class="line"></span><span>10</span></button>
+    <button type="button" class="scroll micro"><span class="mouse"></span><span>Листайте вниз</span></button>
+    <div class="arrows">
+      <button type="button" aria-label="Предыдущая глава" class="prev"></button>
+      <button type="button" aria-label="Следующая глава" class="next"></button>
+    </div>
+  </footer>
+  <dialog id="index" aria-labelledby="list-title">
+    <div class="menu-head"><div class="logo"><img src="assets/brand.svg" alt=""><span>Berserk</span></div><button class="close micro" type="button">Закрыть</button></div>
+    <div class="list-inner"><h2 id="list-title">Главы</h2><nav class="list" aria-label="Оглавление"></nav>
+    <div class="menu-end"><p>По манге Кэнтаро Миуры <span>◆</span> В тексте есть спойлеры</p><button class="motion micro" type="button"></button></div></div>
+  </dialog>
+  <dialog id="lore" aria-labelledby="detail-title"><div class="sheet"><button class="close micro" type="button">Закрыть</button><article></article></div></dialog>
+  <div id="announce" class="sr-only" aria-live="polite"></div>
+  <noscript>Включите JavaScript, чтобы открыть интерактивную хронику.</noscript>
+</body>
+</html>
